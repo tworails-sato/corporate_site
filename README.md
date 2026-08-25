@@ -19,6 +19,7 @@
 - `prefers-reduced-motion` 対応
 - Next.js Imageによる画像最適化（ヘッダーロゴ、ISSUEレーダーチャートを含む）
 - note RSS最新3件取得（6時間キャッシュ）、サムネイル・抜粋表示、取得失敗時の穏当な代替表示
+- Google Analytics 4による全ページのアクセス計測
 - 問い合わせの必須入力、クライアント／サーバー両方の検証、送信中・成功・失敗表示、二重送信防止、honeypot
 
 ## 未確定項目
@@ -29,7 +30,7 @@
 2. noteアカウント名：既定値は `tworails_sato` です。別アカウントへ変更する場合のみ、`NOTE_ACCOUNT` にURLの `note.com/` 直後の値を設定してください。取得失敗時は「準備中」の案内を表示します。
 3. 問い合わせ送信先：`CONTACT_TO_EMAIL` を設定してください。
 4. リーダーズGAP専用LP：現在は `https://ceo-sherpa.com/gap.pdf` への暫定リンクです。専用LP公開後に `app/services/page.tsx` のURLを差し替えてください。
-5. プライバシーポリシー：公開前に内容、制定日、Cookie・アクセス解析に関する記載を専門家へ確認してください。GA4等を導入する場合は記載を更新してください。
+5. プライバシーポリシー：Google Analyticsに関する説明を追記済みです。公開前に内容と制定日を専門家へ確認してください。
 
 ## 必要な環境変数
 
@@ -38,6 +39,7 @@
 | 変数 | 必須 | 用途 |
 |---|---:|---|
 | `NEXT_PUBLIC_SITE_URL` | 本番で必須 | canonical、OGP、sitemap、構造化データの基準URL。例：`https://t-rails.com` |
+| `NEXT_PUBLIC_GA_MEASUREMENT_ID` | 任意 | GA4測定ID。未設定時は `G-9BVF497DX3` を使用 |
 | `NOTE_ACCOUNT` | 任意 | noteアカウント名。未設定時は `tworails_sato` を使用 |
 | `RESEND_API_KEY` | フォーム送信時 | Resendの秘密鍵。サーバーでのみ使用し、ブラウザへ露出しません |
 | `CONTACT_TO_EMAIL` | フォーム送信時 | 問い合わせ受信先 |
@@ -77,7 +79,7 @@ npm run build
 2. Vercelで「Add New Project」からリポジトリをImportします。
 3. Framework PresetがNext.js、Root Directoryがこのプロジェクト直下になっていることを確認します。
 4. Build Commandは `next build`（通常は自動検出）、Output Directoryは未指定のままにします。
-5. Environment Variablesへ上記5変数を登録します。秘密鍵はProduction・Previewそれぞれ必要な範囲だけに設定します。
+5. Environment Variablesへ上記6変数を登録します。GA4測定IDは `NEXT_PUBLIC_GA_MEASUREMENT_ID=G-9BVF497DX3` とし、秘密鍵はProduction・Previewそれぞれ必要な範囲だけに設定します。
 6. まずPreview Deploymentで5ページ、モバイルメニュー、画像、404、フォーム送信、OGP、`/sitemap.xml`、`/robots.txt` を確認します。
 7. 問題がなければProductionへ昇格し、`*.vercel.app` のURLで最終確認します。
 8. VercelのDomainsから `t-rails.com` と必要に応じて `www.t-rails.com` を追加します。正規URLへリダイレクトする側を決めます。

@@ -3,6 +3,7 @@ import { Archivo, Noto_Sans_JP } from "next/font/google";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { ViewEffects } from "@/components/view-effects";
+import { GoogleAnalytics } from "@/components/google-analytics";
 import "./globals.css";
 
 const noto = Noto_Sans_JP({
@@ -20,6 +21,10 @@ const archivo = Archivo({
 });
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://t-rails.com";
+const configuredMeasurementId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() || "G-9BVF497DX3";
+const measurementId = /^G-[A-Z0-9]+$/.test(configuredMeasurementId)
+  ? configuredMeasurementId
+  : "G-9BVF497DX3";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -76,6 +81,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main id="main">{children}</main>
         <SiteFooter />
         <ViewEffects />
+        <GoogleAnalytics measurementId={measurementId} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organization).replace(/</g, "\\u003c") }}
