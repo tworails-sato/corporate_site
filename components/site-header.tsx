@@ -4,10 +4,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
-const links = [
+const links: { href: string; label: string; external?: boolean }[] = [
   { href: "/services", label: "サービス" },
-  { href: "https://karte.ceo-sherpa.com/partners.html", label: "パートナー制度", external: true },
-  { href: "/#column", label: "コラム" },
   { href: "/company", label: "会社概要" },
 ];
 

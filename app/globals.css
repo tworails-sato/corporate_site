@@ -339,3 +339,20 @@ footer { padding: 56px 0; border-top: 1px solid var(--hairline); color: var(--gr
   .marquee-track { transform: none; }
   [data-reveal] { opacity: 1; transform: none; }
 }
+
+/* スタートアップスタジオの流れ・Q&A */
+.catalog-media--steps { display: flex; aspect-ratio: auto; padding: 36px; align-items: center; background: var(--sky-soft); }
+.step-flow { width: 100%; margin: 0; padding: 0; list-style: none; }
+.step-flow li { display: grid; padding: 18px 0; border-bottom: 1px solid var(--hairline); grid-template-columns: 76px 1fr; font-size: 18px; font-weight: 900; line-height: 1.6; }
+.step-flow li:last-child { border-bottom: 0; }
+.step-flow span { color: var(--red); font-size: 15px; font-weight: 800; line-height: 1.9; }
+.step-flow small { grid-column: 2; color: #444; font-size: 13px; font-weight: 500; }
+.faq { max-width: 820px; margin: 0 0 40px; }
+.faq h3 { margin: 0 0 12px; font-size: 18px; font-weight: 900; }
+.faq details { border-bottom: 1px solid var(--hairline); }
+.faq summary { padding: 16px 0; font-weight: 700; cursor: pointer; }
+.faq p { margin: 0 0 20px; color: #333; font-size: 15px; line-height: 2; }
+@media (max-width: 840px) { .catalog-media--steps { padding: 20px; } }
+.why-body { max-width: 760px; margin-top: 32px; }
+.why-body p { margin: 0 0 20px; font-size: 16px; line-height: 2.1; }
+.catalog-body h3 { color: var(--ink); font-size: 17px; line-height: 1.7; }

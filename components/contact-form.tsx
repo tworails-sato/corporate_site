@@ -69,7 +69,7 @@ export function ContactForm() {
       <div className="field">
         <label htmlFor="subject">ご用件<span className="required">必須</span></label>
         <select id="subject" name="subject" required aria-invalid={Boolean(errors.subject)} aria-describedby={errors.subject ? "subject-error" : undefined} defaultValue="">
-          <option value="" disabled>選択してください</option><option>パートナー制度について</option><option>診断の導入について（自社で受けたい）</option><option>採用について（インターン等）</option><option>取材・その他</option>
+          <option value="" disabled>選択してください</option><option>新規事業のご相談（スタートアップスタジオ）</option><option>社長カルテOEMについて</option><option>社長カルテを受けた方のご相談</option><option>リーダーズGAPについて</option><option>採用について（インターン等）</option><option>取材・その他</option>
         </select>{errors.subject && <span id="subject-error" className="field-error">{errors.subject}</span>}
       </div>
       <div className="field"><label htmlFor="name">お名前<span className="required">必須</span></label><input id="name" name="name" type="text" autoComplete="name" required maxLength={80} placeholder="山田 太郎" aria-invalid={Boolean(errors.name)} aria-describedby={errors.name ? "name-error" : undefined} />{errors.name && <span id="name-error" className="field-error">{errors.name}</span>}</div>

@@ -12,7 +12,7 @@ export default function OpenGraphImage() {
       </div>
       <div style={{ display: "flex", marginTop: 75, fontSize: 78, fontWeight: 900, lineHeight: 1.28 }}>Passion should never<br />be left behind.</div>
       <div style={{ display: "flex", marginTop: 52, width: 510, flexDirection: "column", gap: 10 }}><span style={{ height: 9, background: "#E60023" }} /><span style={{ height: 9, background: "#7EC8E3" }} /></div>
-      <div style={{ display: "flex", marginTop: 38, color: "#6B6B6B", fontSize: 24, fontWeight: 600, letterSpacing: "3px" }}>ORGANIZATIONAL DIAGNOSTICS</div>
+      <div style={{ display: "flex", marginTop: 38, color: "#6B6B6B", fontSize: 24, fontWeight: 600, letterSpacing: "3px" }}>NEW BUSINESS DEVELOPMENT</div>
     </div>,
     size,
   );

@@ -6,27 +6,43 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = pageMetadata(
   "サービス",
-  "社長カルテ、リーダーズGAP、社長カルテPartners（OEM）をご紹介します。",
+  "新規事業の検証を90日で行うスタートアップスタジオ、社長カルテOEM、リーダーズGAPをご紹介します。",
   "/services",
 );
 
 export default function ServicesPage() {
   return (
     <>
-      <div className="page-hero"><div className="container"><p className="page-en">SERVICE</p><h1>サービス</h1><p>Two Railsは、経営者の意思決定と組織の実行のあいだにある「認識のズレ」を可視化する診断サービスを開発しています。目的の異なる2つの診断で、経営者が本当の課題に気づく最初の一歩を支えます。</p></div></div>
+      <div className="page-hero"><div className="container"><p className="page-en">SERVICE</p><h1>サービス</h1><p>Two rails は、事業の種を、芽吹かせてお返しする会社です。新規事業の立ち上げ、お客様との商談づくり、組織づくりの3つを承っています。</p></div></div>
 
-      <section className="product-detail" id="shacho-karte"><div className="container">
-        <div className="prod-head" data-reveal><span className="prod-tag">FOR CEO</span><h2 className="prod-name">社長カルテ</h2></div>
-        <p className="prod-lead" data-reveal>経営者の優先課題を、<span className="mark">16テーマ</span>で可視化する。</p>
-        <p className="prod-desc" data-reveal>収益性・成長性・組織機能・事業継続性など、経営を全般から網羅する16テーマのエグゼクティブ診断です。経営者自身の回答から強みと伸びしろを構造化し、約800名の経営者データと比較したレポートを自動生成。商談前の掘り起こしツールとして、眠っている名刺リストを「対話のきっかけ」に変えます。</p>
+      <section className="product-detail" id="startup-studio"><div className="container">
+        <div className="prod-head" data-reveal><span className="prod-tag">FOR NEW BUSINESS</span><h2 className="prod-name">スタートアップスタジオ</h2></div>
+        <p className="prod-lead" data-reveal>その新規事業が売れるかどうかを、<span className="mark">90日</span>で確かめる。</p>
+        <p className="prod-desc" data-reveal>やりたい事業はある。けれど、社員は既存の事業で手いっぱいで、任せられる人がいない。そんな会社に代わって、値付けまで含めた企画、試作品づくり、実際の営業と商談までを進めます。作って終わりにせず、売るところまで行うのが特長です。</p>
+        <div className="oem-points"><article className="oem-point" data-reveal><h3>1. 企画</h3><p>誰に、何を、いくらで売るかを決めます。</p></article><article className="oem-point" data-reveal><h3>2. 試作品</h3><p>ページやツールなど、売るために必要なものを作ります。</p></article><article className="oem-point" data-reveal><h3>3. 営業・商談</h3><p>実際にお客様へ提案し、合う売り方を見つけます。</p></article></div>
+        <div className="faq" data-reveal>
+          <h3>ご相談の前に</h3>
+          <details><summary>売れることを約束してもらえますか？</summary><p>お約束するのは、売れることではなく、売れるかどうかが分かるところまでです。同じ理由で、商談の件数もお約束していません。</p></details>
+          <details><summary>当社は何をすればよいですか？</summary><p>最初の3件の商談は、代表の佐藤が担当します。4件目からは貴社の方にもご同席いただき、お客様との窓口も少しずつお任せします。ご提案先のリストも、お持ちでしたらご用意をお願いします。</p></details>
+          <details><summary>90日が終わったら、どうなりますか？</summary><p>「社内で回す」「社外で続ける」「いったん見直す」の3つから選んでいただきます。社内で回す場合は、別のご契約で、3か月かけて担当の方へ引き継ぎます。</p></details>
+          <details><summary>途中でやめられますか？</summary><p>90日が最小の単位のため、途中での終了は承っていません。</p></details>
+          <details><summary>アイデアがなくても相談できますか？</summary><p>やりたい事業のアイデアがある会社が対象です。まだ形になっていない段階でも構いません。</p></details>
+        </div>
+        <Link href="/contact" className="button" data-reveal>新規事業について相談する</Link>
+      </div></section>
+
+      <section className="product-detail tint" id="oem"><div className="container" id="shacho-karte">
+        <div className="prod-head" data-reveal><span className="prod-tag sky">FOR SALES</span><h2 className="prod-name">社長カルテOEM</h2></div>
+        <p className="prod-lead" data-reveal>売りたい商品の<span className="mark">手前</span>に、話すきっかけをつくる。</p>
+        <p className="prod-desc" data-reveal>会員やお客様はたくさんいるのに、商品を案内するきっかけがない。そんな会社のためのサービスです。経営診断「社長カルテ」をもとに、貴社の商品につながるオリジナルの診断をつくります。診断を受けていただく場から、お声がけ、商談までの流れを設計し、最後は貴社の担当の方だけで回せる形にします。</p>
         <div className="prod-grid">
           <div className="shot" data-reveal><Image src="/images/shacho-karte-report.jpg" width={808} height={708} sizes="(max-width: 840px) 100vw, 50vw" alt="社長カルテ レポートサマリ（16テーマ別スコア・レーダーチャート）" /></div>
-          <div data-reveal><ul className="feature-list"><li>経営を網羅する16テーマをスコアで可視化</li><li>高スコア／優先確認テーマを自動で色分け・整理</li><li>約800名の経営者データと比較したレポートを自動生成</li><li>レポートがそのまま「どの課題から支援するか」の対話台本になる</li></ul><p className="caption-text">実際のレポートサマリ。このレポートをもとに面談するだけで、支援の会話が自然に始まります。</p><a href="https://karte.ceo-sherpa.com/" target="_blank" rel="noopener" className="text-link">社長カルテの詳細を見る ↗</a></div>
+          <div data-reveal><ul className="feature-list"><li>貴社の商品に合わせた診断の開発</li><li>セミナーやメルマガなど、受けていただく場の設計</li><li>お声がけから商談までの流れづくり</li><li>社内の担当の方だけで回せるようになるまでの支援</li></ul><p className="caption-text">元になる経営診断「社長カルテ」のレポート。約800名の経営者と接して得た知見をもとに開発しました。</p><a href="https://karte.ceo-sherpa.com/" target="_blank" rel="noopener" className="text-link">社長カルテを見る ↗</a></div>
         </div>
       </div></section>
 
-      <section className="product-detail tint" id="leaders-gap"><div className="container">
-        <div className="prod-head" data-reveal><span className="prod-tag sky">FOR ORGANIZATION</span><h2 className="prod-name">リーダーズGAP</h2></div>
+      <section className="product-detail" id="leaders-gap"><div className="container">
+        <div className="prod-head" data-reveal><span className="prod-tag">FOR ORGANIZATION</span><h2 className="prod-name">リーダーズGAP</h2></div>
         <p className="prod-lead" data-reveal>社長と現場の<span className="mark">「認識のズレ」</span>を、数値にする。</p>
         <p className="prod-desc" data-reveal>社長・幹部・現場それぞれの回答を突き合わせ、組織内の認識ギャップを定量化する組織診断です。「うちの会社は大丈夫」の内側で実際に起きていることをデータが可視化し、どのテーマから支援に入るべきか、優先順位を明らかにします。権限移譲や組織改善の起点として活用できます。</p>
         <div className="prod-grid">
@@ -35,14 +51,7 @@ export default function ServicesPage() {
         </div>
       </div></section>
 
-      <section className="section section--border"><div className="container">
-        <p className="page-en" data-reveal>FOR PARTNERS — OEM</p><h2 className="section-title" data-reveal>診断を、<span className="mark">あなたの看板</span>で。<br />社長カルテ Partners。</h2>
-        <p className="prod-desc" data-reveal>コンサルタント・士業・BtoB実務家の方へ。社長カルテを自社サービスとして提供できるOEMパートナー制度をご用意しています。診断ツールを自身のブランドで活用し、休眠顧客の掘り起こしから継続支援までを、一貫して設計できます。</p>
-        <div className="oem-points"><article className="oem-point" data-reveal><h3>自社ブランドで提供</h3><p>診断を自身の看板で提供でき、クライアントとの関係を主導できます。</p></article><article className="oem-point" data-reveal><h3>掘り起こしの武器に</h3><p>眠っている名刺リストを、診断を起点とした商談機会へ変換します。</p></article><article className="oem-point" data-reveal><h3>継続支援まで設計</h3><p>診断で見えた課題を起点に、伴走支援へと自然につなげられます。</p></article></div>
-        <a href="https://karte.ceo-sherpa.com/partners.html" target="_blank" rel="noopener" className="text-link" data-reveal>パートナー制度・OEMの詳細を見る ↗</a>
-      </div></section>
-
-      <section className="cta-band"><div className="container"><h2>経営者との対話の<br />きっかけをつくりましょう。</h2><Rails /><p>パートナー制度・診断の導入について、お気軽にご相談ください。</p><a href="https://karte.ceo-sherpa.com/partners.html" target="_blank" rel="noopener" className="button">パートナー制度・OEMを見る</a><Link href="/contact" className="button button--ghost-light">導入の相談をする</Link></div></section>
+      <section className="cta-band"><div className="container"><h2>その事業の種、<br />眠らせていませんか。</h2><Rails /><p>ご相談には、3営業日以内にご返信します。</p><Link href="/contact" className="button">お問い合わせ</Link></div></section>
     </>
   );
 }
