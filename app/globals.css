@@ -376,3 +376,23 @@ footer { padding: 56px 0; border-top: 1px solid var(--hairline); color: var(--gr
 .prod-worry { margin-top: 24px; }
 @media (max-width: 840px) { .catalog-item .catalog-body, .catalog-item--reverse .catalog-body { order: 1; } .catalog-item .catalog-media, .catalog-item--reverse .catalog-media { order: 2; } .pc-only { display: none; } }
 @media (prefers-reduced-motion: reduce) { .hero-lead { opacity: 1; animation: none; } }
+.hero-lead { margin-bottom: 44px; }
+.issue-tag { display: inline-flex; align-items: center; gap: 10px; padding: 8px 18px 8px 8px; border-radius: 4px; color: #fff; background: var(--ink); font-size: 17px; font-weight: 900; }
+.issue-tag b { padding: 3px 9px; border-radius: 3px; background: var(--red); font-size: 14px; }
+.issue-nav { display: grid; margin: 48px 0 24px; padding: 0; grid-template-columns: repeat(3,1fr); gap: 20px; list-style: none; }
+.issue-nav a { display: grid; padding: 24px; border: 2px solid var(--ink); border-radius: 6px; background: #fff; grid-template-columns: auto 1fr; column-gap: 14px; row-gap: 6px; align-items: center; }
+.issue-nav a:hover { border-color: var(--red); }
+.issue-nav b { color: var(--red); font-size: 18px; font-weight: 900; }
+.issue-nav span { font-size: 20px; font-weight: 900; }
+.issue-nav small { grid-column: 2; color: #444; font-size: 14px; }
+.catalog-item { scroll-margin-top: 88px; }
+.why-body .why-lead { margin-bottom: 28px; font-size: clamp(20px,2.4vw,28px); font-weight: 900; line-height: 1.8; }
+.strength-no { margin: 0 0 12px; color: var(--red); font-size: 16px; font-weight: 900; }
+.engine-flow { display: grid; margin: 40px 0 28px; padding: 0; grid-template-columns: repeat(4,1fr); gap: 20px; list-style: none; }
+.engine-flow li { padding: 24px 20px; border-top: 4px solid var(--red); background: var(--sky-soft); }
+.engine-flow b { color: var(--red); font-size: 22px; }
+.engine-flow h3 { margin: 8px 0; font-size: 17px; font-weight: 900; line-height: 1.6; }
+.engine-flow p { margin: 0; font-size: 14px; line-height: 1.9; }
+.engine-note { margin: 0; font-weight: 700; line-height: 1.9; }
+@media (max-width: 840px) { .issue-nav, .engine-flow { grid-template-columns: 1fr; gap: 12px; } .issue-nav a { padding: 16px 18px; } }
+@media (max-width: 480px) { #products .section-title { font-size: 6vw; text-wrap: wrap; white-space: nowrap; } }

@@ -15,11 +15,16 @@ export default async function Home() {
         <div className="container">
           <div className="products-heading" data-reveal>
             <p className="section-label">SOLUTION</p>
-            <h2 className="section-title">AI × 事業開発ノウハウで、<br />経営の壁を越える。</h2>
-            <p className="products-lead">事業が成長するときに、多くの会社がぶつかる課題。打ち手を増やす前に、まず信頼関係を見る。その視点で突破する、3つのソリューションを提供しています。</p>
+            <h2 className="section-title">事業開発のノウハウとAIで、<br />突破口をつくる。</h2>
+            <p className="products-lead">事業を広げていくときに、必ずぶつかるであろう壁。それを突破するためのツールとサービスを開発しています。</p>
           </div>
+          <ul className="issue-nav" data-reveal>
+            <li><a href="#issue-business"><b>01</b><span>事業開発の課題</span><small>新しい事業を進めたい</small></a></li>
+            <li><a href="#issue-sales"><b>02</b><span>営業の課題</span><small>お客様との接点を増やしたい</small></a></li>
+            <li><a href="#issue-team"><b>03</b><span>組織の課題</span><small>任せられる人を育てたい</small></a></li>
+          </ul>
           <div className="product-catalog">
-            <article className="catalog-item" data-reveal>
+            <article id="issue-business" className="catalog-item" data-reveal>
               <div className="catalog-media catalog-media--steps">
                 <ol className="step-flow">
                   <li><span>01</span>企画<small>誰に、何を、いくらで売るか</small></li>
@@ -29,9 +34,9 @@ export default async function Home() {
                 </ol>
               </div>
               <div className="catalog-body">
-                <span className="product-tag">FOR NEW BUSINESS</span>
+                <span className="issue-tag"><b>01</b>事業開発の課題</span>
                 <p className="service-name"><Image src="/images/logo-startup-studio.png" alt="スタートアップスタジオ" width={1000} height={157} className="service-logo service-logo--ss" /></p>
-                <h3 className="catalog-worry">やりたい新規事業はあるのに、任せられる人も、時間も足りない</h3>
+                <h3 className="catalog-worry">「やりたい新規事業はあるのに、任せられる人も、時間も足りない」</h3>
                 <p className="catalog-desc">社員は、いまの事業で手いっぱい。そんな会社に代わって、<strong>企画から試作品、実際の営業まで</strong>を進めます。そのあと社内へ引き継ぐところまで、続けてご依頼いただけます。</p>
                 <dl className="catalog-specs">
                   <div><dt>対象</dt><dd>やりたい新規事業のアイデアがある会社</dd></div>
@@ -41,14 +46,14 @@ export default async function Home() {
                 <Link href="/services#startup-studio" className="text-link">スタートアップスタジオを見る →</Link>
               </div>
             </article>
-            <article className="catalog-item catalog-item--reverse" data-reveal>
+            <article id="issue-sales" className="catalog-item catalog-item--reverse" data-reveal>
               <div className="catalog-media">
                 <Image src="/images/shacho-karte-report.jpg" alt="OEMの元になる診断「社長カルテ」のレポート画面" fill sizes="(max-width: 840px) 100vw, 50vw" />
               </div>
               <div className="catalog-body">
-                <span className="product-tag product-tag--sky">FOR SALES</span>
+                <span className="issue-tag"><b>02</b>営業の課題</span>
                 <p className="service-name"><Image src="/images/logo-shacho-karte-oem.png" alt="社長カルテOEM" width={567} height={151} className="service-logo service-logo--oem" /></p>
-                <h3 className="catalog-worry">名刺や会員リストはあるのに、提案するきっかけがない</h3>
+                <h3 className="catalog-worry">「顧客との接点や理解をもっと増やし、適切なサービスを届けたい」</h3>
                 <p className="catalog-desc">交換した名刺も、会員の方も増えたのに、そのままになっている。そんな会社のために、<strong>貴社の商品につながる経営診断</strong>をつくり、受けていただく場から商談までの流れを設計します。</p>
                 <dl className="catalog-specs">
                   <div><dt>対象</dt><dd>会員や、企業のお客様をすでにお持ちの会社</dd></div>
@@ -58,14 +63,14 @@ export default async function Home() {
                 <Link href="/services#oem" className="text-link">社長カルテOEMを見る →</Link>
               </div>
             </article>
-            <article className="catalog-item" data-reveal>
+            <article id="issue-team" className="catalog-item" data-reveal>
               <div className="catalog-media">
                 <Image src="/images/leaders-gap-screenshot.jpg" alt="リーダーズGAPの診断レポート画面" fill sizes="(max-width: 840px) 100vw, 50vw" />
               </div>
               <div className="catalog-body">
-                <span className="product-tag">FOR ORGANIZATION</span>
+                <span className="issue-tag"><b>03</b>組織の課題</span>
                 <p className="service-name"><Image src="/images/logo-leaders-gap.png" alt="リーダーズGAP" width={210} height={41} className="service-logo service-logo--gap" /><span className="service-kana">リーダーズGAP</span></p>
-                <h3 className="catalog-worry">責任者を育てたいのに、なかなか育たない</h3>
+                <h3 className="catalog-worry">「事業を任せられる責任者を育成したい」</h3>
                 <p className="catalog-desc">研修や制度を増やす前に、社長と責任者、現場の<strong>見え方がどこでズレているか</strong>を確かめる組織診断です。経営層と現場、部門と部門の両面から、ズレの大きいところを明らかにします。</p>
                 <dl className="catalog-specs">
                   <div><dt>診断構造</dt><dd>上下＋左右の多面診断</dd></div>
@@ -80,19 +85,28 @@ export default async function Home() {
         </div>
       </section>
 
-      <section className="section section--border" id="why">
+      <section className="section section--border" id="values">
         <div className="container">
-          <p className="section-label" data-reveal>WHY TWO RAILS</p>
-          <h2 className="section-title d1" data-reveal>打ち手の前に、<br />信頼関係から見ます。</h2>
+          <p className="section-label" data-reveal>OUR VALUES</p>
+          <h2 className="section-title d1" data-reveal>Two rails が大切にしていること</h2>
           <div className="why-body d2" data-reveal>
-            <p>うまくいかないとき、人は焦ります。焦ると、ルールを増やし、お金や仕組みで人を動かそうとします。けれど、縛られた人は、言われたことしかしなくなります。</p>
-            <p>足りないのは、打ち手ではなく信頼関係かもしれません。社長と責任者。会社とお客様。私たちは、まずそこから見ていきます。</p>
+            <p className="why-lead">人として、正しいか。<br />そこに、信頼関係はあるか。</p>
+            <p>売上を上げる打ち手は、世の中にたくさんあります。私たちは、単なる打ち手ではなく、人としての正しさと、人と人との信頼関係を土台にした事業とサービスをつくっています。</p>
+            <p>うまくいかないときほど、焦って、ルールやお金で人を動かしたくなります。そんなときこそ、この2つに立ち返ります。</p>
           </div>
+        </div>
+      </section>
+
+      <section className="section section--border" id="strength">
+        <div className="container">
+          <p className="section-label" data-reveal>OUR STRENGTH</p>
+          <h2 className="section-title d1" data-reveal>Two rails の強み</h2>
           <div className="oem-points">
-            <article className="oem-point" data-reveal><h3>約800名の経営者から学んだ実学</h3><p>経営者と接して得た知見を整理し、診断や事業づくりの土台にしています。</p></article>
-            <article className="oem-point" data-reveal><h3>新規事業を50件以上</h3><p>代表の佐藤が、これまでに手がけてきた新規事業の数です。</p></article>
+            <article className="oem-point" data-reveal><h3>経営者から学んだ「経営実学」と、独自の診断エンジン</h3><p>約800名の経営者と接して得た学びを整理し、AIと組み合わせて、経営の課題を見つける仕組みにしました。</p></article>
+            <article className="oem-point" data-reveal><h3>新規事業を50件以上手がけた経験</h3><p>代表の佐藤が、企画から立ち上げまでの現場で積み重ねてきました。</p></article>
             <article className="oem-point" data-reveal><h3>自社でも、作って売ってきた</h3><p>社長カルテもリーダーズGAPも、自分たちで企画し、開発し、販売してきました。</p></article>
           </div>
+          <Link href="/strength" className="text-link">強みをくわしく見る →</Link>
         </div>
       </section>
 

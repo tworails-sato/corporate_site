@@ -13,11 +13,11 @@ export const metadata: Metadata = pageMetadata(
 export default function ServicesPage() {
   return (
     <>
-      <div className="page-hero"><div className="container"><p className="page-en">SOLUTION</p><h1>サービス</h1><p>AI × 事業開発ノウハウで、経営の壁を越える。事業が成長するときに多くの会社がぶつかる課題を、打ち手を増やす前に、信頼関係から見て突破します。</p></div></div>
+      <div className="page-hero"><div className="container"><p className="page-en">SOLUTION</p><h1>サービス</h1><p>事業開発のノウハウとAIで、突破口をつくる。事業を広げていくときに、必ずぶつかるであろう壁。それを突破するためのツールとサービスを開発しています。</p></div></div>
 
       <section className="product-detail" id="startup-studio"><div className="container">
-        <div className="prod-head" data-reveal><span className="prod-tag">FOR NEW BUSINESS</span><h2 className="prod-name"><Image src="/images/logo-startup-studio.png" alt="スタートアップスタジオ" width={1000} height={157} className="service-logo service-logo--ss" /></h2></div>
-        <p className="prod-worry" data-reveal>やりたい新規事業はあるのに、任せられる人も、時間も足りない</p>
+        <div className="prod-head" data-reveal><span className="issue-tag"><b>01</b>事業開発の課題</span><h2 className="prod-name"><Image src="/images/logo-startup-studio.png" alt="スタートアップスタジオ" width={1000} height={157} className="service-logo service-logo--ss" /></h2></div>
+        <p className="prod-worry" data-reveal>「やりたい新規事業はあるのに、任せられる人も、時間も足りない」</p>
         <p className="prod-lead" data-reveal>その新規事業が売れるかどうかを、<span className="mark">90日</span>で確かめる。</p>
         <p className="prod-desc" data-reveal>無理に任せて失敗すると、担当した方は「失敗した人」になり、社長も次を任せにくくなります。だから先に、社外の私たちが、値付けまで含めた企画、試作品づくり、実際の営業と商談までを進めます。売れるかどうかが分かってから、社内へ引き継げます。</p>
         <div className="oem-points"><article className="oem-point" data-reveal><h3>1. 企画</h3><p>誰に、何を、いくらで売るかを決めます。</p></article><article className="oem-point" data-reveal><h3>2. 試作品</h3><p>ページやツールなど、売るために必要なものを作ります。</p></article><article className="oem-point" data-reveal><h3>3. 営業・商談</h3><p>実際にお客様へ提案し、合う売り方を見つけます。</p></article></div>
@@ -33,8 +33,8 @@ export default function ServicesPage() {
       </div></section>
 
       <section className="product-detail tint" id="oem"><div className="container" id="shacho-karte">
-        <div className="prod-head" data-reveal><span className="prod-tag sky">FOR SALES</span><h2 className="prod-name"><Image src="/images/logo-shacho-karte-oem.png" alt="社長カルテOEM" width={567} height={151} className="service-logo service-logo--oem" /></h2></div>
-        <p className="prod-worry" data-reveal>名刺や会員リストはあるのに、提案するきっかけがない</p>
+        <div className="prod-head" data-reveal><span className="issue-tag"><b>02</b>営業の課題</span><h2 className="prod-name"><Image src="/images/logo-shacho-karte-oem.png" alt="社長カルテOEM" width={567} height={151} className="service-logo service-logo--oem" /></h2></div>
+        <p className="prod-worry" data-reveal>「顧客との接点や理解をもっと増やし、適切なサービスを届けたい」</p>
         <p className="prod-lead" data-reveal>売りたい商品の<span className="mark">手前</span>に、話すきっかけをつくる。</p>
         <p className="prod-desc" data-reveal>久しぶりの連絡がいきなり売り込みでは、せっかくのご縁が遠のきます。だから先に、相手の経営に役立つ診断をお届けします。「社長カルテ」をもとに、貴社の商品につながるオリジナルの診断をつくります。診断を受けていただく場から、お声がけ、商談までの流れを設計し、最後は貴社の担当の方だけで回せる形にします。</p>
         <div className="prod-grid">
@@ -44,8 +44,8 @@ export default function ServicesPage() {
       </div></section>
 
       <section className="product-detail" id="leaders-gap"><div className="container">
-        <div className="prod-head" data-reveal><span className="prod-tag">FOR ORGANIZATION</span><h2 className="prod-name"><Image src="/images/logo-leaders-gap.png" alt="リーダーズGAP" width={210} height={41} className="service-logo service-logo--gap" /><span className="service-kana">リーダーズGAP</span></h2></div>
-        <p className="prod-worry" data-reveal>責任者を育てたいのに、なかなか育たない</p>
+        <div className="prod-head" data-reveal><span className="issue-tag"><b>03</b>組織の課題</span><h2 className="prod-name"><Image src="/images/logo-leaders-gap.png" alt="リーダーズGAP" width={210} height={41} className="service-logo service-logo--gap" /><span className="service-kana">リーダーズGAP</span></h2></div>
+        <p className="prod-worry" data-reveal>「事業を任せられる責任者を育成したい」</p>
         <p className="prod-lead" data-reveal>社長と現場の<span className="mark">「認識のズレ」</span>を、数値にする。</p>
         <p className="prod-desc" data-reveal>育たないのは、本人の力不足ではなく、社長と責任者で見えているものが違うからかもしれません。研修や制度を増やす前に、社長・幹部・現場それぞれの回答を突き合わせ、どこで見え方がズレているのかを数値で確かめます。何から話し合い、何を任せるのか、順番を決める材料になります。</p>
         <div className="prod-grid">

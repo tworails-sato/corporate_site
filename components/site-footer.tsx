@@ -8,6 +8,7 @@ export function SiteFooter() {
         <span>©2026 合同会社Two Rails</span>
         <nav className="footer-nav" aria-label="フッターナビゲーション">
           <a href={NOTE_PROFILE_URL} target="_blank" rel="noopener">コラム（note）</a>
+          <Link href="/strength">強み</Link>
           <Link href="/company">会社概要</Link>
           <Link href="/recruit">採用情報</Link>
           <Link href="/privacy">プライバシーポリシー</Link>
