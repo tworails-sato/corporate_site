@@ -358,8 +358,21 @@ footer { padding: 56px 0; border-top: 1px solid var(--hairline); color: var(--gr
 .desktop-nav { margin-left: auto; margin-right: 32px; }
 #column { scroll-margin-top: 88px; }
 .catalog-body h3.catalog-worry { margin: 20px 0 14px; color: var(--ink); font-size: clamp(21px,2.3vw,28px); font-weight: 900; line-height: 1.6; text-wrap: pretty; }
-.catalog-answer { display: flex; margin: 0 0 18px; align-items: center; gap: 12px; color: var(--red); font-size: 18px; font-weight: 900; }
-.catalog-answer span { padding: 2px 10px; border: 1px solid var(--red); font-size: 12px; font-weight: 700; }
 .prod-worry { margin: 0 0 12px; color: #444; font-size: 16px; font-weight: 700; }
 .recruit-body .section-title { font-size: clamp(22px,3vw,34px); }
 .recruit-body p { max-width: 760px; margin: 0 0 20px; line-height: 2.1; }
+.hero-lead { max-width: 1000px; margin: 0 0 22px; font-size: clamp(21px,2.7vw,34px); font-weight: 900; line-height: 1.75; text-wrap: pretty; opacity: 0; animation: fadeUp .8s ease 1s forwards; }
+.service-name { display: flex; margin: 22px 0 0; align-items: center; flex-wrap: wrap; gap: 10px 16px; }
+.service-logo { display: block; width: auto; max-width: 100%; }
+.service-logo--ss { width: min(380px,100%); height: auto; }
+.service-logo--oem { width: min(290px,100%); height: auto; }
+.service-logo--gap { width: min(230px,100%); height: auto; }
+.service-kana { color: #444; font-size: 15px; font-weight: 700; }
+.prod-name { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 16px; }
+.karte-logo { display: block; width: 130px; height: auto; margin: 20px 0 0; }
+.prod-head { flex-direction: column; align-items: flex-start; gap: 20px; }
+.prod-head .service-logo--ss { width: min(460px,100%); }
+.prod-head .service-logo--oem { width: min(340px,100%); }
+.prod-worry { margin-top: 24px; }
+@media (max-width: 840px) { .catalog-item .catalog-body, .catalog-item--reverse .catalog-body { order: 1; } .catalog-item .catalog-media, .catalog-item--reverse .catalog-media { order: 2; } .pc-only { display: none; } }
+@media (prefers-reduced-motion: reduce) { .hero-lead { opacity: 1; animation: none; } }

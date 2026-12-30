@@ -54,7 +54,8 @@ export function HomeHero() {
             <span className="ln"><span>世界を創る。</span></span>
           </h1>
           <span className="rails-mark" aria-hidden="true"><span /><span /></span>
-          <p className="hero-sub">Two rails は、経営者の迷いを断ち切り、「やりたい」を前に進める会社です。<br />新規事業、営業、組織。どこで止まっているのかを見つけ、動き出すところまで形にします。</p>
+          <p className="hero-lead">Two rails は、世の中を良くしたいという「情熱」を、<br className="pc-only" />世の中に広げていくことで、win-winをつくる会社です。</p>
+          <p className="hero-sub">自分だけでなく、社員もお客様も良くしたい。その想いと良いものを持ちながら、まだ知られていない。私たちはそんな経営者を応援し、共に良くなる仕事をつくります。</p>
           <Link href="/services" className="button hero-cta">サービスを見る</Link>
         </div>
         <div className="scroll-cue" aria-hidden="true">SCROLL</div>
