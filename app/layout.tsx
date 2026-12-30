@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     template: "%s ｜ Two Rails",
   },
   description:
-    "Two railsは、事業の種を芽吹かせてお返しする会社です。新規事業を企画から営業まで進め、売れるかどうかを90日で確かめます。",
+    "Two railsは、経営者の迷いを断ち切り、「やりたい」を前に進める会社です。新規事業、営業、組織の3つのサービスをご用意しています。",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     siteName: "Two Rails",
     title: "Two Rails ｜ 情熱が放置されない世界を創る",
     description:
-      "事業の種を、芽吹かせてお返しする。新規事業を企画から営業まで進め、売れるかどうかを90日で確かめます。",
+      "経営者の迷いを断ち切り、「やりたい」を前に進める。新規事業、営業、組織の3つのサービスをご用意しています。",
     url: "/",
     images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
   },
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Two Rails ｜ 情熱が放置されない世界を創る",
     description:
-      "事業の種を、芽吹かせてお返しする。新規事業を企画から営業まで進め、売れるかどうかを90日で確かめます。",
+      "経営者の迷いを断ち切り、「やりたい」を前に進める。新規事業、営業、組織の3つのサービスをご用意しています。",
     images: ["/opengraph-image"],
   },
   icons: { icon: "/icon" },

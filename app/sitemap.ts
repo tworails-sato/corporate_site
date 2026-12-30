@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = process.env.NEXT_PUBLIC_SITE_URL || "https://t-rails.com";
-  return ["", "/company", "/services", "/contact", "/privacy"].map((path) => ({
+  return ["", "/company", "/services", "/recruit", "/contact", "/privacy"].map((path) => ({
     url: `${base}${path}`,
     lastModified: new Date(),
     changeFrequency: path === "" ? "weekly" : "monthly",

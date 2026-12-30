@@ -7,6 +7,8 @@ import { useEffect, useRef, useState } from "react";
 const links: { href: string; label: string; external?: boolean }[] = [
   { href: "/services", label: "サービス" },
   { href: "/company", label: "会社概要" },
+  { href: "/#column", label: "コラム" },
+  { href: "/recruit", label: "採用情報" },
 ];
 
 export function SiteHeader() {

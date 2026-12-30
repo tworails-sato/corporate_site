@@ -6,9 +6,9 @@ const tieCount = 10;
 function MarqueeItems() {
   return (
     <>
-      <span>NEW BUSINESS DEVELOPMENT</span>
-      <span className="out">90 DAYS</span>
-      <span>企画 <em>×</em> 試作 <em>×</em> 営業</span>
+      <span>NEW BUSINESS</span>
+      <span className="out">SALES</span>
+      <span>新規事業 <em>×</em> 営業 <em>×</em> 組織</span>
       <span className="out">TWO RAILS</span>
     </>
   );
@@ -47,20 +47,20 @@ export function HomeHero() {
         </div>
 
         <div className="container hero-inner">
-          <p className="hero-eyebrow">TWO RAILS LLC — NEW BUSINESS DEVELOPMENT</p>
+          <p className="hero-eyebrow">TWO RAILS LLC</p>
           <h1>
             <span className="ln"><span>情熱が、</span></span>
             <span className="ln"><span>放置されない</span></span>
             <span className="ln"><span>世界を創る。</span></span>
           </h1>
           <span className="rails-mark" aria-hidden="true"><span /><span /></span>
-          <p className="hero-sub">Two rails は、事業の種を、芽吹かせてお返しする会社です。<br />社内に任せる人がいない新規事業を、企画から試作品づくり、実際の営業まで進め、売れるかどうかを90日で確かめます。</p>
+          <p className="hero-sub">Two rails は、経営者の迷いを断ち切り、「やりたい」を前に進める会社です。<br />新規事業、営業、組織。どこで止まっているのかを見つけ、動き出すところまで形にします。</p>
           <Link href="/services" className="button hero-cta">サービスを見る</Link>
         </div>
         <div className="scroll-cue" aria-hidden="true">SCROLL</div>
       </section>
 
-      <div className="marquee" aria-label="新規事業の企画、試作、営業、Two rails">
+      <div className="marquee" aria-label="新規事業、営業、組織、Two rails">
         <div className="marquee-track" aria-hidden="true">
           <MarqueeItems />
           <MarqueeItems />

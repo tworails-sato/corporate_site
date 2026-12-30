@@ -2,8 +2,11 @@ import Link from "next/link";
 import Image from "next/image";
 import { Rails } from "@/components/rails";
 import { HomeHero } from "@/components/home-hero";
+import { getNoteArticles, NOTE_PROFILE_URL } from "@/lib/note";
 
-export default function Home() {
+export default async function Home() {
+  const { articles, fallback } = await getNoteArticles();
+
   return (
     <>
       <HomeHero />
@@ -12,8 +15,8 @@ export default function Home() {
         <div className="container">
           <div className="products-heading" data-reveal>
             <p className="section-label">SERVICES</p>
-            <h2 className="section-title">会社の成長を止める、3つの壁。</h2>
-            <p className="products-lead">やりたいことはあるのに、社内で止まってしまう。どこで止まっているかに合わせて、3つのサービスをご用意しています。</p>
+            <h2 className="section-title">いま、どこで止まっていますか。</h2>
+            <p className="products-lead">やりたいことはあるのに、社内で前に進まない。よくある3つのお悩みと、それぞれに合わせたサービスです。</p>
           </div>
           <div className="product-catalog">
             <article className="catalog-item" data-reveal>
@@ -27,9 +30,9 @@ export default function Home() {
               </div>
               <div className="catalog-body">
                 <span className="product-tag">FOR NEW BUSINESS</span>
-                <p className="catalog-logo">スタートアップスタジオ</p>
-                <h3>壁 1｜新規事業を任せられる人も、時間も足りない</h3>
-                <p className="catalog-desc">やりたい事業はあるのに、社員は既存の事業で手いっぱい。そんな会社に代わって、<strong>企画から試作品、実際の営業まで</strong>を進めます。そのあと社内へ引き継ぐところまで、続けてご依頼いただけます。</p>
+                <h3 className="catalog-worry">やりたい新規事業はあるのに、任せられる人も、時間も足りない</h3>
+                <p className="catalog-answer"><span>サービス</span>スタートアップスタジオ</p>
+                <p className="catalog-desc">社員は、いまの事業で手いっぱい。そんな会社に代わって、<strong>企画から試作品、実際の営業まで</strong>を進めます。そのあと社内へ引き継ぐところまで、続けてご依頼いただけます。</p>
                 <dl className="catalog-specs">
                   <div><dt>対象</dt><dd>やりたい新規事業のアイデアがある会社</dd></div>
                   <div><dt>期間</dt><dd>90日</dd></div>
@@ -44,8 +47,8 @@ export default function Home() {
               </div>
               <div className="catalog-body">
                 <span className="product-tag product-tag--sky">FOR SALES</span>
-                <p className="catalog-logo catalog-logo--gap">社長カルテOEM</p>
-                <h3>壁 2｜名刺や会員リストはあるのに、提案するきっかけがない</h3>
+                <h3 className="catalog-worry">名刺や会員リストはあるのに、提案するきっかけがない</h3>
+                <p className="catalog-answer"><span>サービス</span>社長カルテOEM</p>
                 <p className="catalog-desc">交換した名刺も、会員の方も増えたのに、そのままになっている。そんな会社のために、<strong>貴社の商品につながる経営診断</strong>をつくり、受けていただく場から商談までの流れを設計します。</p>
                 <dl className="catalog-specs">
                   <div><dt>対象</dt><dd>会員や、企業のお客様をすでにお持ちの会社</dd></div>
@@ -61,8 +64,8 @@ export default function Home() {
               </div>
               <div className="catalog-body">
                 <span className="product-tag">FOR ORGANIZATION</span>
-                <p className="catalog-logo catalog-logo--gap">リーダーズGAP</p>
-                <h3>壁 3｜責任者が、なかなか育たない</h3>
+                <h3 className="catalog-worry">責任者を育てたいのに、なかなか育たない</h3>
+                <p className="catalog-answer"><span>サービス</span>リーダーズGAP</p>
                 <p className="catalog-desc">研修や制度を増やす前に、社長と責任者、現場の<strong>見え方がどこでズレているか</strong>を確かめる組織診断です。経営層と現場、部門と部門の両面から、ズレの大きいところを明らかにします。</p>
                 <dl className="catalog-specs">
                   <div><dt>診断構造</dt><dd>上下＋左右の多面診断</dd></div>
@@ -107,6 +110,35 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="section section--border" id="column">
+        <div className="container">
+          <p className="section-label" data-reveal>COLUMN</p><h2 className="section-title d1" data-reveal>経営の現場から。</h2>
+          {articles.length > 0 ? (
+            <div className="column-grid">
+              {articles.map((article) => (
+                <a key={article.url} href={article.url} target="_blank" rel="noopener" className="column-card d2" data-reveal>
+                  <span
+                    className={`column-thumbnail${article.image === "/logo.png" ? " column-thumbnail--fallback" : ""}`}
+                    style={{ backgroundImage: `url(${JSON.stringify(article.image)})` }}
+                    aria-hidden="true"
+                  />
+                  <span className="column-content">
+                    {article.date && <span className="column-date">{article.date}</span>}
+                    <span className="column-title">{article.title}</span>
+                    {article.excerpt && <span className="column-excerpt">{article.excerpt}</span>}
+                  </span>
+                </a>
+              ))}
+            </div>
+          ) : (
+            fallback && <p className="column-fallback d2" data-reveal>最新記事を準備中です。公開済みの記事はnoteでご覧いただけます。</p>
+          )}
+          <div className="column-footer d3" data-reveal>
+            <a href={NOTE_PROFILE_URL} target="_blank" rel="noopener" className="text-link">記事一覧を見る →</a>
+          </div>
+        </div>
+      </section>
+
       <section className="initiative-strip section--border">
         <div className="container" data-reveal>
           <p>私たちは、事業づくりだけでなく、挑戦する人が最初の一歩を踏み出せる場づくりにも取り組んでいます。</p>
@@ -115,7 +147,7 @@ export default function Home() {
       </section>
 
       <section className="cta-band">
-        <div className="container"><h2 data-reveal>その事業の種、<br />眠らせていませんか。</h2><Rails /><p data-reveal>新規事業・OEM・リーダーズGAPのご相談を承っています。3営業日以内にご返信します。</p><Link href="/contact" className="button" data-reveal>お問い合わせ</Link></div>
+        <div className="container"><h2 data-reveal>止まっているところから、<br />お聞かせください。</h2><Rails /><p data-reveal>新規事業・OEM・リーダーズGAPのご相談を承っています。3営業日以内にご返信します。</p><Link href="/contact" className="button" data-reveal>お問い合わせ</Link></div>
       </section>
     </>
   );

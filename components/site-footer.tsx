@@ -9,6 +9,7 @@ export function SiteFooter() {
         <nav className="footer-nav" aria-label="フッターナビゲーション">
           <a href={NOTE_PROFILE_URL} target="_blank" rel="noopener">コラム（note）</a>
           <Link href="/company">会社概要</Link>
+          <Link href="/recruit">採用情報</Link>
           <Link href="/privacy">プライバシーポリシー</Link>
           <Link href="/contact">お問い合わせ</Link>
         </nav>
