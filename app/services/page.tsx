@@ -23,11 +23,12 @@ export default function ServicesPage() {
         <div className="oem-points"><article className="oem-point" data-reveal><h3>1. 企画</h3><p>誰に、何を、いくらで売るかを決めます。</p></article><article className="oem-point" data-reveal><h3>2. 試作品</h3><p>ページやツールなど、売るために必要なものを作ります。</p></article><article className="oem-point" data-reveal><h3>3. 営業・商談</h3><p>実際にお客様へ提案し、合う売り方を見つけます。</p></article></div>
         <div className="faq" data-reveal>
           <h3>ご相談の前に</h3>
-          <details><summary>売れることを約束してもらえますか？</summary><p>お約束するのは、売れることではなく、売れるかどうかが分かるところまでです。同じ理由で、商談の件数もお約束していません。</p></details>
-          <details><summary>当社は何をすればよいですか？</summary><p>最初の3件の商談は、代表の佐藤が担当します。4件目からは貴社の方にもご同席いただき、お客様との窓口も少しずつお任せします。ご提案先のリストも、お持ちでしたらご用意をお願いします。</p></details>
-          <details><summary>90日が終わったら、どうなりますか？</summary><p>「社内で回す」「社外で続ける」「いったん見直す」の3つから選んでいただきます。社内で回す場合は、別のご契約で、3か月かけて担当の方へ引き継ぎます。</p></details>
-          <details><summary>途中でやめられますか？</summary><p>90日が最小の単位のため、途中での終了は承っていません。</p></details>
-          <details><summary>アイデアがなくても相談できますか？</summary><p>やりたい事業のアイデアがある会社が対象です。まだ形になっていない段階でも構いません。</p></details>
+          <details><summary>販売や商談の件数は、保証してもらえますか？</summary><p>お約束するのは、売れることではなく、売れるかどうかを判断できる材料をそろえるところまでです。商談の件数も、お約束はしておりません。</p></details>
+          <details><summary>検証とは、どこまでを指しますか？</summary><p>テストマーケティングと商談を行い、「有償でも契約したいお客様がいるか」「無理なく提供を続けられるか」を確かめ、結果をご報告するところまでです。</p></details>
+          <details><summary>90日で終わらなかった場合は、どうなりますか？</summary><p>当社が担当する作業が残っている場合は、追加費用なしで完了まで行います。売れなかったことを理由とする延長や、貴社のご事情で遅れた場合は、別途ご相談となります。</p></details>
+          <details><summary>当社は何をすればよいですか？</summary><p>ご提案先リストのご用意と、ご契約いただいたお客様への対応をお願いします。最初の商談は当社が担当し、貴社の方にもご同席いただきながら、窓口を少しずつお任せします。広告費やサーバー代などの実費は、事前にご相談のうえ、貴社にご負担いただきます。</p></details>
+          <details><summary>90日後は、どうなりますか？</summary><p>検証の結果をもとに、続けるかどうかをご判断いただきます。つくったサービスや、集まったお客様の情報は、貴社にお渡しします。社内で続ける場合の引き継ぎは、別のご契約です（3か月が目安です）。</p></details>
+          <details><summary>途中でやめられますか？</summary><p>90日が最小の単位のため、途中での終了は承っていません。貴社のご事情で中止される場合も、ご返金はいたしかねます。</p></details>
         </div>
         <Link href="/contact" className="button" data-reveal>新規事業について相談する</Link>
       </div></section>
